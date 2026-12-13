@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CanteenQ - Skip The Queue</title>
+
+  <!-- Google Fonts: Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              orange: '#FF6B35',
+              orangeDark: '#E8531E',
+              orangeLight: '#FFF0E9',
+              cream: '#FFFBF5',
+              creamDark: '#FFF3E4',
+              brown: '#2C1810',
+              brownMuted: '#6E5042',
+              border: '#F0E2D4',
+            },
+          },
+          fontFamily: {
+            heading: ['Poppins', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          boxShadow: {
+            card: '0 8px 24px -4px rgba(44, 24, 16, 0.08), 0 2px 6px -1px rgba(44, 24, 16, 0.04)',
+            cardHover: '0 16px 32px -6px rgba(255, 107, 53, 0.16), 0 4px 12px -2px rgba(44, 24, 16, 0.06)',
+            float: '0 12px 32px rgba(44, 24, 16, 0.16)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- React 18 & Babel Standalone -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body class="bg-brand-cream text-brand-brown font-sans antialiased selection:bg-brand-orange selection:text-white">
+  <div id="root"></div>
+
+  <script type="text/babel" src="./data.js"></script>
+  <script type="text/babel" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+/* Custom animations & polish for CanteenQ */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FFFBF5;
+  color: #2C1810;
+}
+
+.font-heading {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Hide scrollbars on horizontal category pill rows while preserving swipe */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes tokenPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.78) translateY(16px);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.04) translateY(-2px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(255, 107, 53, 0.45);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 22px rgba(255, 107, 53, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(255, 107, 53, 0);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmerLine {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-token-pop {
+  animation: tokenPop 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-pulse-ring {
+  animation: pulseRing 2.2s infinite;
+}
+
+.animate-float-slow {
+  animation: floatSlow 3s ease-in-out infinite;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.32s ease-out forwards;
+}
+
+.cooking-shimmer {
+  background: linear-gradient(90deg, #FF6B35 0%, #FF9F68 50%, #FF6B35 100%);
+  background-size: 200% 100%;
+  animation: shimmerLine 1.8s linear infinite;
+}
